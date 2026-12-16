@@ -16,13 +16,16 @@ import (
 	"time"
 )
 
-const (
+var (
 	depsDevPurlBatchURL  = "https://api.deps.dev/v3alpha/purlbatch"
 	depsDevSinglePurlURL = "https://api.deps.dev/v3alpha/purl/"
 	eolPurlIndexURL      = "https://endoflife.date/api/v1/identifiers/purl"
 	eolProductsURL       = "https://endoflife.date/api/v1/products/"
-	maxRespBytes         = 16 << 20
-	batchSize            = 100
+)
+
+const (
+	maxRespBytes = 16 << 20
+	batchSize    = 100
 )
 
 // Ecosystems supported by deps.dev PURL endpoints
