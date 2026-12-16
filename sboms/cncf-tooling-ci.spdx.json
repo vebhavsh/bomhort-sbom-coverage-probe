@@ -1,0 +1,540 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "cncf/sbom CI generation chain",
+  "documentNamespace": "https://github.com/cncf/sbom/tooling-ci/ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+  "creationInfo": {
+    "created": "2026-12-09T14:50:44Z",
+    "creators": [
+      "Tool: util/generate-tooling-sbom.sh",
+      "Tool: Waybill v0.10.0"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-Tooling-CI",
+      "name": "cncf/sbom-ci-generation-chain",
+      "versionInfo": "ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+      "downloadLocation": "https://github.com/cncf/sbom.git",
+      "filesAnalyzed": false,
+      "supplier": "Organization: CNCF",
+      "homepage": "https://github.com/cncf/sbom",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef----GITHUB-WORKFLOWS-REUSABLE-CBOM-YML",
+      "name": "Local workflow ./.github/workflows/reusable-cbom.yml",
+      "versionInfo": "ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+      "downloadLocation": "https://github.com/cncf/sbom.git",
+      "filesAnalyzed": false,
+      "supplier": "Organization: CNCF",
+      "homepage": "https://github.com/cncf/sbom/blob/ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68/.github/workflows/reusable-cbom.yml",
+      "primaryPackagePurpose": "SOURCE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef----GITHUB-WORKFLOWS-REUSABLE-SBOM-YML",
+      "name": "Local workflow ./.github/workflows/reusable-sbom.yml",
+      "versionInfo": "ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+      "downloadLocation": "https://github.com/cncf/sbom.git",
+      "filesAnalyzed": false,
+      "supplier": "Organization: CNCF",
+      "homepage": "https://github.com/cncf/sbom/blob/ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68/.github/workflows/reusable-sbom.yml",
+      "primaryPackagePurpose": "SOURCE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-ACTIONS-CHECKOUT-V5",
+      "name": "GitHub Action actions/checkout",
+      "versionInfo": "v5",
+      "downloadLocation": "https://github.com/actions/checkout",
+      "filesAnalyzed": false,
+      "supplier": "Organization: GitHub",
+      "homepage": "https://github.com/actions/checkout",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-ACTIONS-DOWNLOAD-ARTIFACT-V4",
+      "name": "GitHub Action actions/download-artifact",
+      "versionInfo": "v4",
+      "downloadLocation": "https://github.com/actions/download-artifact",
+      "filesAnalyzed": false,
+      "supplier": "Organization: GitHub",
+      "homepage": "https://github.com/actions/download-artifact",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-ACTIONS-SETUP-GO-V6",
+      "name": "GitHub Action actions/setup-go",
+      "versionInfo": "v6",
+      "downloadLocation": "https://github.com/actions/setup-go",
+      "filesAnalyzed": false,
+      "supplier": "Organization: GitHub",
+      "homepage": "https://github.com/actions/setup-go",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-ACTIONS-UPLOAD-ARTIFACT-V4",
+      "name": "GitHub Action actions/upload-artifact",
+      "versionInfo": "v4",
+      "downloadLocation": "https://github.com/actions/upload-artifact",
+      "filesAnalyzed": false,
+      "supplier": "Organization: GitHub",
+      "homepage": "https://github.com/actions/upload-artifact",
+      "primaryPackagePurpose": "FRAMEWORK",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ToolingWorkflow",
+      "name": "Local workflow .github/workflows/generate-tooling-sbom.yml",
+      "versionInfo": "ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+      "downloadLocation": "https://github.com/cncf/sbom.git",
+      "filesAnalyzed": false,
+      "supplier": "Organization: CNCF",
+      "homepage": "https://github.com/cncf/sbom/blob/ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68/.github/workflows/generate-tooling-sbom.yml",
+      "primaryPackagePurpose": "SOURCE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ToolingScript",
+      "name": "Local script util/generate-tooling-sbom.sh",
+      "versionInfo": "ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68",
+      "downloadLocation": "https://github.com/cncf/sbom.git",
+      "filesAnalyzed": false,
+      "supplier": "Organization: CNCF",
+      "homepage": "https://github.com/cncf/sbom/blob/ba73cbd4b9060dc71fbb42fbf538b73d7b8dbc68/util/generate-tooling-sbom.sh",
+      "primaryPackagePurpose": "SOURCE",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Waybill",
+      "name": "Waybill",
+      "versionInfo": "v0.10.0",
+      "downloadLocation": "https://github.com/kusari-oss/waybill/releases/download/v0.10.0/waybill-v0.10.0-x86_64-unknown-linux-gnu.tar.gz",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Kusari",
+      "homepage": "https://github.com/kusari-oss/waybill",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-CBOMkit",
+      "name": "CBOMkit-action",
+      "versionInfo": "sha256:47c2505267dc5f055152616ffa0d0076b7d0824fe9e0de670b572d1ebad2fc4b",
+      "downloadLocation": "https://ghcr.io/cbomkit/cbomkit-action@sha256:47c2505267dc5f055152616ffa0d0076b7d0824fe9e0de670b572d1ebad2fc4b",
+      "filesAnalyzed": false,
+      "supplier": "Organization: PQCA",
+      "homepage": "https://github.com/cbomkit/cbomkit-action",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-cdxgen",
+      "name": "cdxgen",
+      "versionInfo": "v13.9.0",
+      "downloadLocation": "https://github.com/cdxgen/cdxgen/releases/download/v13.9.0/cdxgen-linux-amd64",
+      "filesAnalyzed": false,
+      "supplier": "Organization: cdxgen",
+      "homepage": "https://github.com/cdxgen/cdxgen",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Zagware",
+      "name": "zagware-scanner",
+      "versionInfo": "088da097354e79cb7f62875b42f0431048ec6a34",
+      "downloadLocation": "https://codeload.github.com/zagware/zagware-scanner/tar.gz/088da097354e79cb7f62875b42f0431048ec6a34",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Zagware",
+      "homepage": "https://github.com/zagware/zagware-scanner",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Go",
+      "name": "Go toolchain",
+      "versionInfo": "go1.27.4",
+      "downloadLocation": "https://go.dev/dl/go1.27.4.linux-amd64.tar.gz",
+      "filesAnalyzed": false,
+      "supplier": "Organization: The Go Authors",
+      "homepage": "https://go.dev/",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-shfmt",
+      "name": "shfmt",
+      "versionInfo": "v3.15.0",
+      "downloadLocation": "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/mvdan/sh",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-PowerShell",
+      "name": "PowerShell",
+      "versionInfo": "v7.7.0",
+      "downloadLocation": "https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/powershell-7.7.0-linux-x64.tar.gz",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Microsoft",
+      "homepage": "https://github.com/PowerShell/PowerShell",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-bulwark-scan",
+      "name": "bulwark-scan",
+      "versionInfo": "0b5215a86b1e7706313bad5375461e53836d99f0",
+      "downloadLocation": "https://codeload.github.com/Cloud-Strategy-Inc/pqc-scanner/tar.gz/0b5215a86b1e7706313bad5375461e53836d99f0",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Cloud Strategy Inc.",
+      "homepage": "https://github.com/Cloud-Strategy-Inc/pqc-scanner",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Node",
+      "name": "Node.js",
+      "versionInfo": "v24.23.0",
+      "downloadLocation": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-linux-x64.tar.xz",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://nodejs.org/",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-luaparse",
+      "name": "luaparse",
+      "versionInfo": "fa4ba476841b9ca4891848dfe96e42336f54f932",
+      "downloadLocation": "https://codeload.github.com/fstirlitz/luaparse/tar.gz/fa4ba476841b9ca4891848dfe96e42336f54f932",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/fstirlitz/luaparse",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-tree-sitter",
+      "name": "tree-sitter",
+      "versionInfo": "0.27.0",
+      "downloadLocation": "https://files.pythonhosted.org/packages/55/12/96c6f72fe360092227f4f3a3b3b6d6997618cdf5bffc849f37a2763fdd78/tree_sitter-0.27.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/tree-sitter/py-tree-sitter",
+      "primaryPackagePurpose": "LIBRARY",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-tree-sitter-perl",
+      "name": "tree-sitter-perl",
+      "versionInfo": "2.1.2",
+      "downloadLocation": "https://files.pythonhosted.org/packages/8d/92/4bace0357a61bc5490e737da3863ec407e2f41a5e09d01333c0a27110756/tree_sitter_perl-2.1.2-cp39-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/tree-sitter-perl/tree-sitter-perl",
+      "primaryPackagePurpose": "LIBRARY",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-CARGO",
+      "name": "cargo",
+      "versionInfo": "1.100.0",
+      "downloadLocation": "https://static.rust-lang.org/dist/cargo-1.100.0-x86_64-unknown-linux-gnu.tar.gz",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://www.rust-lang.org",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-RUSTC",
+      "name": "rustc",
+      "versionInfo": "1.100.0",
+      "downloadLocation": "https://static.rust-lang.org/dist/rustc-1.100.0-x86_64-unknown-linux-gnu.tar.gz",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://www.rust-lang.org",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-RUSI",
+      "name": "rusi",
+      "versionInfo": "v4.4.0",
+      "downloadLocation": "https://github.com/cdxgen/cdxgen-plugins-bin/releases/download/v4.4.0/rusi-linux-amd64",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/cdxgen/cdxgen-plugins-bin/tree/v4.4.0/thirdparty/rusi",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-DOSAI",
+      "name": "dosai",
+      "versionInfo": "v5.0.0",
+      "downloadLocation": "https://github.com/owasp-dep-scan/dosai/releases/download/v5.0.0/Dosai-linux-amd64-full",
+      "filesAnalyzed": false,
+      "supplier": "NOASSERTION",
+      "homepage": "https://github.com/owasp-dep-scan/dosai",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-AWSCLI",
+      "name": "AWS CLI",
+      "versionInfo": "latest",
+      "downloadLocation": "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Amazon Web Services",
+      "homepage": "https://aws.amazon.com/cli/",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-GitHubCLI",
+      "name": "GitHub CLI",
+      "versionInfo": "latest",
+      "downloadLocation": "https://cli.github.com/packages",
+      "filesAnalyzed": false,
+      "supplier": "Organization: GitHub",
+      "homepage": "https://cli.github.com/",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-YQ",
+      "name": "yq",
+      "versionInfo": "latest",
+      "downloadLocation": "https://github.com/mikefarah/yq/releases/latest/download/yq_linux_amd64",
+      "filesAnalyzed": false,
+      "supplier": "Person: Mike Farah",
+      "homepage": "https://github.com/mikefarah/yq",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-GoToolchain",
+      "name": "Go toolchain",
+      "versionInfo": "1.24",
+      "downloadLocation": "https://go.dev/dl/",
+      "filesAnalyzed": false,
+      "supplier": "Organization: Go team",
+      "homepage": "https://go.dev/",
+      "primaryPackagePurpose": "APPLICATION",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-Tooling-CI"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef----GITHUB-WORKFLOWS-REUSABLE-CBOM-YML"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef----GITHUB-WORKFLOWS-REUSABLE-SBOM-YML"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ACTIONS-CHECKOUT-V5"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ACTIONS-DOWNLOAD-ARTIFACT-V4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ACTIONS-SETUP-GO-V6"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-ACTIONS-UPLOAD-ARTIFACT-V4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-ToolingWorkflow"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-ToolingScript"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Waybill"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-CBOMkit"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-cdxgen"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Zagware"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Go"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-shfmt"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-PowerShell"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-bulwark-scan"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-Node"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-luaparse"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-tree-sitter"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-tree-sitter-perl"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-CARGO"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-RUSTC"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-RUSI"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-DOSAI"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-AWSCLI"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-GitHubCLI"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-YQ"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Tooling-CI",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-GoToolchain"
+    }
+  ]
+}
